@@ -6,19 +6,17 @@ The focus is on ensuring functional accuracy, database integrity, and seamless r
 
 ---
 
-## 🚀 Applications Covered
+## 🚀 Applications Feature Covered
 
 | No | Application | Description / Focus |
 |----|--------------|--------------------|
 | 1️⃣ | **mReporting SKF Pharma** | Sales & reporting mobile app for field force management |
-| 2️⃣ | **mReporting AHD** | Automation for field-level healthcare activity tracking |
-| 3️⃣ | **Novo (Prottoy100)** | Reporting & performance analytics system |
-| 4️⃣ | **SKF Oncology (Onc)** | Specialized reporting platform for oncology division |
-| 5️⃣ | **Servier** | Pharma field-force data tracking and reporting module |
-| 6️⃣ | **DA System** | Complete manual testing coverage from APK development to release |
-| 7️⃣ | **CBD** | User manual created for mobile version (web excluded) |
-| 8️⃣ | **KioskC** | Order management and process validation testing |
-| 9️⃣ | **Seen RX** | Mobile app functionality validation & feature list documentation |
+| 2️⃣ | **order** | Product order process|
+| 3️⃣ | **Doctor-call-report** | doctor visit and update |
+| 4️⃣ | **RX** | capture RX |
+| 5️⃣ | **Monthly visit plan** | Monthly doctor visit plan  |
+| 6️⃣ | **Daily visit plan** | Daily target for doctor visit |
+
 
 ---
 
@@ -90,21 +88,12 @@ Each release cycle follows the below test flow:
 
 ---
 
-## 📅 Test & Release Schedule
 
-| Release Version | Test Type | Result | Date |
-|------------------|------------|---------|------|
-| v1.0.0 | Smoke + Regression | ✅ Passed | 2025-06-01 |
-| v1.0.1 | Regression | ⚙️ Retesting | 2025-07-12 |
-| v1.1.0 | Full Functional | ✅ Passed | 2025-08-25 |
-| v1.2.0 | UAT + Final Validation | 🚧 Pending | 2025-10-15 |
-
----
 
 ## 👥 Contributors
-- **Samanta Mostafiz** — QA Engineer / Application Support  
+- **Samanta Mostafiz** — QA Engineer / Application Support intern
 - **Transcom IT Team** — Development & Deployment  
-- **Client Teams** — SKF, DA, TDCL, AHD
+- **Client Teams** — SKF, TDCL
 
 ---
 
@@ -112,18 +101,18 @@ Each release cycle follows the below test flow:
 All major mobile APKs under Transcom have been **validated for production deployment**, ensuring:
 - Clean database mapping  
 - Accurate field reporting  
-- Zero-crash releases  
+- Minor-crash releases  
 - Optimized CPanel automation  
 
 ---
 
 ## 🧭 Next Steps
 - Automate regression suites (Cypress or Appium plan)
-- Integrate RTM → Jira mapping  
+- Integrate RTM → Trello mapping  
 - Add SQL-based validation scripts for Looker reports  
 - Migrate Excel-based release sheet into a web QA dashboard
 
 ---
 
-> _Maintained by Samanta Mostafiz — SQA & Application Support @ Transcom Limited_
+> _Maintained by Samanta Mostafiz — SQA & Application Support intern @ Transcom Limited_
 
